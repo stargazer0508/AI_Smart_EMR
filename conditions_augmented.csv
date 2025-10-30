@@ -1,0 +1,86 @@
+﻿text,label
+fever lo pain undi,Possible infection causing fever. Further tests advised.
+fever undi,Possible infection causing fever. Further tests advised.
+fever,Possible infection causing fever. Further tests advised.
+high fever undi,"Severe fever detected, may need immediate care."
+high fever ledu,"Severe fever detected, may need immediate care."
+high fever vundi,"Severe fever detected, may need immediate care."
+high fever,"Severe fever detected, may need immediate care."
+mild fever sir,"Low-grade fever, monitor and hydrate."
+mild fever and తేలికపాటి జ్వరం,"Low-grade fever, monitor and hydrate."
+తేలికపాటి జ్వరం vundi,"Low-grade fever, monitor and hydrate."
+mild fever,"Low-grade fever, monitor and hydrate."
+back pain and వెన్నునొప్పి,Back pain could be due to posture or lifestyle.
+back pain vundi,Back pain could be due to posture or lifestyle.
+వెన్నునొప్పి pain undi,Back pain could be due to posture or lifestyle.
+back pain,Back pain could be due to posture or lifestyle.
+తక్కువ వెన్నునొప్పి vundi,"Chronic lower back pain, suggest physiotherapy."
+lower back pain lo pain undi,"Chronic lower back pain, suggest physiotherapy."
+lower back pain and తక్కువ వెన్నునొప్పి,"Chronic lower back pain, suggest physiotherapy."
+lower back pain,"Chronic lower back pain, suggest physiotherapy."
+కీళ్ల నొప్పులు pain undi,"Joint pain may be arthritis-related, consider specialist consult."
+joint pain vundi,"Joint pain may be arthritis-related, consider specialist consult."
+joint pain sir,"Joint pain may be arthritis-related, consider specialist consult."
+joint pain,"Joint pain may be arthritis-related, consider specialist consult."
+diabetes sir,Diabetes detected. Lifestyle management recommended.
+diabetes and డయాబెటిస్,Diabetes detected. Lifestyle management recommended.
+diabetes undi,Diabetes detected. Lifestyle management recommended.
+diabetes,Diabetes detected. Lifestyle management recommended.
+high sugar and అధిక చక్కెర,"High sugar levels, monitor closely."
+high sugar undi,"High sugar levels, monitor closely."
+high sugar,"High sugar levels, monitor closely."
+blood sugar issue undi,"Blood sugar issue, schedule diabetes screening."
+blood sugar issue sir,"Blood sugar issue, schedule diabetes screening."
+blood sugar issue ledu,"Blood sugar issue, schedule diabetes screening."
+blood sugar issue,"Blood sugar issue, schedule diabetes screening."
+చలి vundi,Cold symptoms detected. Rest and hydration recommended.
+cold sir,Cold symptoms detected. Rest and hydration recommended.
+cold undi,Cold symptoms detected. Rest and hydration recommended.
+cold,Cold symptoms detected. Rest and hydration recommended.
+దగ్గు pain undi,Persistent cough may need further evaluation.
+cough vundi,Persistent cough may need further evaluation.
+cough,Persistent cough may need further evaluation.
+గొంతు నొప్పి pain undi,Sore throat could be viral. Warm fluids may help.
+sore throat sir,Sore throat could be viral. Warm fluids may help.
+sore throat vundi,Sore throat could be viral. Warm fluids may help.
+sore throat,Sore throat could be viral. Warm fluids may help.
+headache and తలనొప్పి,Headache detected. Could be stress or dehydration.
+headache sir,Headache detected. Could be stress or dehydration.
+తలనొప్పి vundi,Headache detected. Could be stress or dehydration.
+headache,Headache detected. Could be stress or dehydration.
+migraine undi,Migraine symptoms. Consider neurology consult if severe.
+మైగ్రేన్ vundi,Migraine symptoms. Consider neurology consult if severe.
+migraine sir,Migraine symptoms. Consider neurology consult if severe.
+migraine,Migraine symptoms. Consider neurology consult if severe.
+chest pain vundi,Chest pain reported. Immediate cardiac evaluation recommended.
+chest pain lo pain undi,Chest pain reported. Immediate cardiac evaluation recommended.
+chest pain,Chest pain reported. Immediate cardiac evaluation recommended.
+breathing difficulty ledu,Breathing difficulty may be respiratory-related. Monitor closely.
+శ్వాస ఇబ్బంది vundi,Breathing difficulty may be respiratory-related. Monitor closely.
+breathing difficulty undi,Breathing difficulty may be respiratory-related. Monitor closely.
+breathing difficulty,Breathing difficulty may be respiratory-related. Monitor closely.
+asthma and ఉబ్బసం,Asthma flare-up suspected. Inhaler or specialist visit needed.
+ఉబ్బసం pain undi,Asthma flare-up suspected. Inhaler or specialist visit needed.
+asthma lo pain undi,Asthma flare-up suspected. Inhaler or specialist visit needed.
+asthma,Asthma flare-up suspected. Inhaler or specialist visit needed.
+allergy lo pain undi,Allergy symptoms. Avoid triggers and consider antihistamines.
+allergy undi,Allergy symptoms. Avoid triggers and consider antihistamines.
+allergy,Allergy symptoms. Avoid triggers and consider antihistamines.
+ఫ్లూ pain undi,Flu-like symptoms detected. Bed rest and fluids advised.
+flu sir,Flu-like symptoms detected. Bed rest and fluids advised.
+flu and ఫ్లూ,Flu-like symptoms detected. Bed rest and fluids advised.
+flu,Flu-like symptoms detected. Bed rest and fluids advised.
+stomach ache undi,Stomach ache may be indigestion. Monitor diet.
+stomach ache sir,Stomach ache may be indigestion. Monitor diet.
+stomach ache,Stomach ache may be indigestion. Monitor diet.
+vomiting lo pain undi,Vomiting observed. Could be infection or food poisoning.
+vomiting sir,Vomiting observed. Could be infection or food poisoning.
+vomiting and వాంతులు,Vomiting observed. Could be infection or food poisoning.
+vomiting,Vomiting observed. Could be infection or food poisoning.
+diarrhea ledu,Diarrhea detected. Hydration is critical.
+విరేచనాలు pain undi,Diarrhea detected. Hydration is critical.
+diarrhea undi,Diarrhea detected. Hydration is critical.
+diarrhea,Diarrhea detected. Hydration is critical.
+స్కిన్ రాష్ pain undi,Skin rash reported. Possible allergy or dermatological issue.
+స్కిన్ రాష్ vundi,Skin rash reported. Possible allergy or dermatological issue.
+skin rash,Skin rash reported. Possible allergy or dermatological issue.

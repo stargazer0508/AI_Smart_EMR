@@ -1,0 +1,24 @@
+text,label
+fever,Possible infection causing fever. Further tests advised.
+high fever,"Severe fever detected, may need immediate care."
+mild fever,"Low-grade fever, monitor and hydrate."
+back pain,Back pain could be due to posture or lifestyle.
+lower back pain,"Chronic lower back pain, suggest physiotherapy."
+joint pain,"Joint pain may be arthritis-related, consider specialist consult."
+diabetes,Diabetes detected. Lifestyle management recommended.
+high sugar,"High sugar levels, monitor closely."
+blood sugar issue,"Blood sugar issue, schedule diabetes screening."
+cold,Cold symptoms detected. Rest and hydration recommended.
+cough,Persistent cough may need further evaluation.
+sore throat,Sore throat could be viral. Warm fluids may help.
+headache,Headache detected. Could be stress or dehydration.
+migraine,Migraine symptoms. Consider neurology consult if severe.
+chest pain,Chest pain reported. Immediate cardiac evaluation recommended.
+breathing difficulty,Breathing difficulty may be respiratory-related. Monitor closely.
+asthma,Asthma flare-up suspected. Inhaler or specialist visit needed.
+allergy,Allergy symptoms. Avoid triggers and consider antihistamines.
+flu,Flu-like symptoms detected. Bed rest and fluids advised.
+stomach ache,Stomach ache may be indigestion. Monitor diet.
+vomiting,Vomiting observed. Could be infection or food poisoning.
+diarrhea,Diarrhea detected. Hydration is critical.
+skin rash,Skin rash reported. Possible allergy or dermatological issue.

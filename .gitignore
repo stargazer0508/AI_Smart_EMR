@@ -1,0 +1,97 @@
+# --- Python ---
+_pycache_/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.egg-info/
+*.egg
+.env
+*.log
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# --- FastAPI / Uvicorn ---
+*.db
+*.sqlite3
+*.db-journal
+
+# --- Virtual Environments ---
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+
+# --- Cache ---
+.cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+_pycache_/
+*.pytest_cache
+
+# --- SQLAlchemy ---
+instance/
+migrations/versions/
+*.db
+*.sql
+*.sqlite
+*.sqlite3
+
+# --- HuggingFace / BERT / ML Models ---
+*.bin
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.pickle
+*.pkl
+models/
+checkpoints/
+weights/
+tokenizers/
+output/
+runs/
+*.onnx
+*.joblib
+
+# HuggingFace cache
+~/.cache/huggingface/
+huggingface/
+transformers_cache/
+datasets/
+
+# --- Data ---
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.zip
+*.gz
+
+# --- Build files ---
+dist/
+build/
+
+# --- Logs ---
+*.log
+logs/
+nohup.out
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Docker (if used) ---
+*.pid
+docker-data/

@@ -1,0 +1,86 @@
+text,label
+fever lo pain undi,General viral infection
+fever undi,General viral infection
+fever,General viral infection
+high fever undi,General viral infection
+high fever ledu,General viral infection
+high fever vundi,General viral infection
+high fever,General viral infection
+mild fever sir,General viral infection
+mild fever and తేలికపాటి జ్వరం,General viral infection
+తేలికపాటి జ్వరం vundi,General viral infection
+mild fever,General viral infection
+back pain and వెన్నునొప్పి,General viral infection
+back pain vundi,General viral infection
+వెన్నునొప్పి pain undi,General viral infection
+back pain,General viral infection
+తక్కువ వెన్నునొప్పి vundi,General viral infection
+lower back pain lo pain undi,General viral infection
+lower back pain and తక్కువ వెన్నునొప్పి,General viral infection
+lower back pain,General viral infection
+కీళ్ల నొప్పులు pain undi,General viral infection
+joint pain vundi,General viral infection
+joint pain sir,General viral infection
+joint pain,General viral infection
+diabetes sir,General viral infection
+diabetes and డయాబెటిస్,General viral infection
+diabetes undi,General viral infection
+diabetes,General viral infection
+high sugar and అధిక చక్కెర,General viral infection
+high sugar undi,General viral infection
+high sugar,General viral infection
+blood sugar issue undi,General viral infection
+blood sugar issue sir,General viral infection
+blood sugar issue ledu,General viral infection
+blood sugar issue,General viral infection
+చలి vundi,Respiratory infection
+cold sir,Respiratory infection
+cold undi,Respiratory infection
+cold,Respiratory infection
+దగ్గు pain undi,Respiratory infection
+cough vundi,Respiratory infection
+cough,Respiratory infection
+గొంతు నొప్పి pain undi,General viral infection
+sore throat sir,General viral infection
+sore throat vundi,General viral infection
+sore throat,General viral infection
+headache and తలనొప్పి,Neurological issue
+headache sir,Neurological issue
+తలనొప్పి vundi,Neurological issue
+headache,Neurological issue
+migraine undi,Neurological issue
+మైగ్రేన్ vundi,Neurological issue
+migraine sir,Neurological issue
+migraine,Neurological issue
+chest pain vundi,Cardiac issue
+chest pain lo pain undi,Cardiac issue
+chest pain,Cardiac issue
+breathing difficulty ledu,Respiratory infection
+శ్వాస ఇబ్బంది vundi,Respiratory infection
+breathing difficulty undi,Respiratory infection
+breathing difficulty,Respiratory infection
+asthma and ఉబ్బసం,General viral infection
+ఉబ్బసం pain undi,General viral infection
+asthma lo pain undi,General viral infection
+asthma,General viral infection
+allergy lo pain undi,General viral infection
+allergy undi,General viral infection
+allergy,General viral infection
+ఫ్లూ pain undi,General viral infection
+flu sir,General viral infection
+flu and ఫ్లూ,General viral infection
+flu,General viral infection
+stomach ache undi,Gastrointestinal issue
+stomach ache sir,Gastrointestinal issue
+stomach ache,Gastrointestinal issue
+vomiting lo pain undi,Gastrointestinal issue
+vomiting sir,Gastrointestinal issue
+vomiting and వాంతులు,Gastrointestinal issue
+vomiting,Gastrointestinal issue
+diarrhea ledu,General viral infection
+విరేచనాలు pain undi,General viral infection
+diarrhea undi,General viral infection
+diarrhea,General viral infection
+స్కిన్ రాష్ pain undi,General viral infection
+స్కిన్ రాష్ vundi,General viral infection
+skin rash,General viral infection
